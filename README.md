@@ -1,6 +1,6 @@
 # Retail Billing System (Shopping Mart)
 
-A menu-driven Python mini billing application built as a first-semester project. It lets shoppers browse a categorized store catalog, manage a cart, apply tiered discounts, validate their email address, and print a formatted receipt.
+A menu-driven Python mini billing application. It lets shoppers browse a categorized store catalog, manage a cart, apply tiered discounts, validate their email address, and print a formatted receipt.
 
 ## Features
 
