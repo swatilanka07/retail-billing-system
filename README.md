@@ -14,6 +14,17 @@ A menu-driven Python mini billing application. It lets shoppers browse a categor
 - **Email Validation:** Uses regular expressions (`re`) to validate the customer's email address before generating the receipt.
 - **Formatted Receipt:** Displays itemized quantities, prices, subtotal, discount applied, and final total.
 
+## Project Structure
+
+```
+retail-billing-system/
+├── notebooks/
+│   └── shopping_mart_billing_system.ipynb
+├── src/
+│   └── shopping_mart_billing_system.py
+└── README.md
+```
+
 ## Python Concepts Used
 
 - Dictionaries, lists, and tuples
@@ -26,5 +37,10 @@ A menu-driven Python mini billing application. It lets shoppers browse a categor
 
 ## How to Run
 
-1. Open `shopping_mart_billing_system.ipynb` in Jupyter Notebook, JupyterLab, or Google Colab.
+### Using the Jupyter Notebook
+1. Open `notebooks/shopping_mart_billing_system.ipynb` in Jupyter Notebook, JupyterLab, or Google Colab.
 2. Run the code cell and follow the interactive prompts in the console output.
+
+### Using the Python Script
+1. Run `python src/shopping_mart_billing_system.py` from the repository root.
+2. Follow the interactive prompts in the terminal.
